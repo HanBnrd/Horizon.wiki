@@ -1,0 +1,5 @@
+1 &sdot; [Fork or import](https://github.com/HanBnrd/Horizon/wiki#1--fork-on-github-or-import-on-gitlab)  
+2 &sdot; [Configure](https://github.com/HanBnrd/Horizon/wiki#2--configure-the-website)  
+3 &sdot; [Upload assets](https://github.com/HanBnrd/Horizon/wiki#3--upload-your-own-profile-picture-qr-code-and-background)  
+4 &sdot; [Modify content](https://github.com/HanBnrd/Horizon/wiki#4--modify-the-content)  
+5 &sdot; [URL](https://github.com/HanBnrd/Horizon/wiki#5--voila)  
