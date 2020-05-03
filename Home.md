@@ -55,4 +55,4 @@ Do not modify this header, this would cause some issues. Write your content just
 
 ## 5 &sdot; Voila!
 
-Your website will be deployed and updated after each modification within minutes at `"https://[YOUR USER NAME].github.io"` if you are on GitHub, or `"https://[YOUR USER NAME].gitlab.io"` if you are on GitLab.
+Your website will be deployed and updated after each modification within minutes at `https://[YOUR USER NAME].github.io` if you are on GitHub, or `https://[YOUR USER NAME].gitlab.io` if you are on GitLab.
